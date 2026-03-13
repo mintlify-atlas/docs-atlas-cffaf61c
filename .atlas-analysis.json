@@ -1,0 +1,142 @@
+{
+  "projectType": "saas",
+  "projectName": "HyperDX",
+  "projectDescription": "Open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
+  "theme": "aspen",
+  "primaryColor": "#57f380",
+  "lightColor": "#091e0d",
+  "darkColor": "#ecfbee",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "architecture",
+              "key-features"
+            ]
+          },
+          {
+            "group": "Getting Started",
+            "pages": [
+              "getting-started/quickstart",
+              "getting-started/docker-compose",
+              "getting-started/all-in-one"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/overview",
+              "deployment/docker-compose",
+              "deployment/bring-your-own-clickhouse",
+              "deployment/local-development",
+              "deployment/configuration"
+            ]
+          },
+          {
+            "group": "Instrumentation",
+            "pages": [
+              "instrumentation/overview",
+              "instrumentation/browser",
+              "instrumentation/nodejs",
+              "instrumentation/python",
+              "instrumentation/opentelemetry"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/logs",
+              "features/traces",
+              "features/metrics",
+              "features/session-replay",
+              "features/correlation"
+            ]
+          },
+          {
+            "group": "Using HyperDX",
+            "pages": [
+              "usage/search-syntax",
+              "usage/dashboards",
+              "usage/alerts",
+              "usage/saved-searches"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/advanced-configuration",
+              "self-hosting/scaling",
+              "self-hosting/security",
+              "self-hosting/monitoring"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/alerts",
+              "api/dashboards",
+              "api/charts",
+              "api/sources",
+              "api/webhooks"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Contributing",
+        "groups": [
+          {
+            "group": "Development",
+            "pages": [
+              "contributing/overview",
+              "contributing/development-setup",
+              "contributing/architecture",
+              "contributing/testing",
+              "contributing/code-style"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Unified observability (logs, metrics, traces, session replays)",
+    "ClickHouse-powered blazing fast queries",
+    "Schema-agnostic design",
+    "OpenTelemetry native support",
+    "Full-text and property search syntax",
+    "Real-time alerts and dashboards",
+    "Multi-tenancy with team-based access control",
+    "Self-hosted and open source"
+  ],
+  "publicApiSurface": [
+    "POST /api/v2/alerts - Create alert",
+    "GET /api/v2/alerts - List alerts",
+    "PUT /api/v2/alerts/:id - Update alert",
+    "DELETE /api/v2/alerts/:id - Delete alert",
+    "POST /api/v2/dashboards - Create dashboard",
+    "GET /api/v2/dashboards - List dashboards",
+    "PUT /api/v2/dashboards/:id - Update dashboard",
+    "DELETE /api/v2/dashboards/:id - Delete dashboard",
+    "POST /api/v2/charts - Create chart",
+    "GET /api/v2/sources - List data sources",
+    "POST /api/v2/webhooks - Create webhook"
+  ]
+}
